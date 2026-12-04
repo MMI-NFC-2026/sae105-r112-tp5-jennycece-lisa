@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Jenny--Cécé
+- prénom : lisa
+- URL Netlify : https://peppy-shortbread-a71f21.netlify.app/
 
 # Travail
 
